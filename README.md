@@ -18,7 +18,7 @@
 - **Telegram bots** that turn those scans into clean, low-noise alerts, with forum topics per
   exchange and one-tap trade links.
 - **AI dev workflows**: Claude Code as the lead developer, Gemini as the junior for routine work,
-  and a memory system that survives `/clear`.
+  and file-based memory for both, so nothing is lost on `/clear`.
 
 ### 📌 Open-source projects
 
@@ -26,7 +26,8 @@
 |---|---|
 | [**last-index-spread-bot**](https://github.com/awtrader01/last-index-spread-bot) | Telegram alerts when a perp's last price breaks away from its index on Binance, Bybit, OKX, Gate, Bitget, MEXC, KuCoin, Aster, Hyperliquid and more. One file, no API keys. |
 | [**claude-gemini-helper**](https://github.com/awtrader01/claude-gemini-helper) | MCP server + skills: Claude Code delegates long, mechanical work to Gemini (Antigravity CLI), keeps the core and reviews the result. Warm-up, sign-in retries, keep-alive, on/off switch. |
-| [**claude-chat-memory**](https://github.com/awtrader01/claude-chat-memory) | "Where we stopped" memory for Claude Code across `/clear`: `+m` to save, automatic recall in the next chat. Plus the Gemini side (`GEMINI.md`, `STATUS.md`). |
+| [**claude-chat-memory**](https://github.com/awtrader01/claude-chat-memory) | "Where we stopped" memory for Claude Code across `/clear`: `+m` to save, automatic recall in the next chat. |
+| [**gemini-task-memory**](https://github.com/awtrader01/gemini-task-memory) | File-based memory for Gemini as a worker: `GEMINI.md` rules it loads by itself, `STATUS.md` progress, `NOTES.md` memos instead of expensive long conversations. |
 
 ### 🧰 Stack
 
@@ -54,7 +55,7 @@ Lighter · REST & WebSocket market data
   межбиржевые спреды, листинги и делистинги.
 - **Telegram-боты** превращают это в аккуратные алерты без шума: ветка форума на каждую биржу,
   кнопка сделки в одно касание.
-- **ИИ в разработке:** Claude Code + Gemini и память между чатами, которая переживает `/clear`.
+- **ИИ в разработке:** Claude Code + Gemini и память на файлах для обоих, которая переживает `/clear`.
 
 Открытые проекты — в таблице выше, у каждого README есть русская версия.
 

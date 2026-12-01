@@ -25,9 +25,9 @@
 | Project | What it does |
 |---|---|
 | [**last-index-spread-bot**](https://github.com/awtrader01/last-index-spread-bot) | Telegram alerts when a perp's last price breaks away from its index on Binance, Bybit, OKX, Gate, Bitget, MEXC, KuCoin, Aster, Hyperliquid and more. One file, no API keys. |
-| [**claude-gemini-helper**](https://github.com/awtrader01/claude-gemini-helper) | MCP server + skills: Claude Code delegates long, mechanical work to Gemini (Antigravity CLI), keeps the core and reviews the result. Warm-up, sign-in retries, keep-alive, on/off switch. |
+| [**claude-gemini-helper**](https://github.com/awtrader01/claude-gemini-helper) | MCP server + skills: Claude Code delegates long, mechanical work to Gemini (Antigravity CLI), keeps the core and reviews the result. A context guard keeps Gemini's quota alive; task memory, one-step installer, on/off switch. |
 | [**claude-chat-memory**](https://github.com/awtrader01/claude-chat-memory) | "Where we stopped" memory for Claude Code across `/clear`: `+m` to save, automatic recall in the next chat. |
-| [**gemini-task-memory**](https://github.com/awtrader01/gemini-task-memory) | File-based memory for Gemini as a worker: `GEMINI.md` rules it loads by itself, `STATUS.md` progress, `NOTES.md` memos instead of expensive long conversations. |
+| [**gemini-chat-memory**](https://github.com/awtrader01/gemini-chat-memory) | The same memory for Gemini: Antigravity (app and `agy` CLI) and Gemini CLI, `+m` / `/remember` to save, automatic recall in a new chat. |
 
 ### 🧰 Stack
 
